@@ -1,0 +1,167 @@
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+}
+
+.app-header {
+  margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin: 0 0 0.5rem;
+}
+
+.app-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+}
+
+.app-header p {
+  color: var(--ink-dim);
+  max-width: 62ch;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.demo-section {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 720px) {
+  .demo-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+.demo-stage {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.demo-stage-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.demo-stage-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.api-chip {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--blue);
+  background: var(--blue-soft);
+  border: 1px solid var(--blue-line);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.demo-stage-body {
+  padding: 1.5rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-height: 100px;
+}
+
+.spec-sheet {
+  background: var(--paper);
+  border: 1px dashed var(--blue-line);
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+}
+
+.spec-sheet-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+  margin: 0 0 0.6rem;
+}
+
+.spec-sheet ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.spec-sheet li {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-dim);
+  line-height: 1.5;
+  padding-left: 0.9rem;
+  position: relative;
+}
+
+.spec-sheet li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--blue);
+}
+
+/* ---- shared demo controls ---- */
+.demo-btn {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  padding: 0.55rem 1rem;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.demo-btn:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.demo-btn-primary {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+}
+
+.demo-btn-primary:hover {
+  background: #2650b3;
+  color: white;
+}
+
+.demo-readout,
+.demo-hint {
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  margin: 0;
+}
+
+.modal-demo-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
